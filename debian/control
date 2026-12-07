@@ -1,0 +1,18 @@
+Source: make
+Section: community/devel
+Priority: optional
+Maintainer: Maxwell <maxwell@blueberrypieos.com>
+Build-Depends: pietoolchain-host (>= 0.3.0), pietoolchain-sdk (>= 0.3.1), autoconf, automake, autopoint, pkgconf:native
+Standards-Version: 4.7.4
+Homepage: https://www.gnu.org/software/make/
+Vcs-Git: https://github.com/blueberrypieos/make.git -b blueberry-pie-os/latest
+Vcs-Browser: https://github.com/blueberrypieos/make
+Rules-Requires-Root: no
+
+Package: make
+Architecture: darwin-arm64
+Depends: libsystem (>= 1356-3)
+Description: GNU utility for directing compilation
+ GNU Make determines which parts of a program need rebuilding and runs
+ the commands to rebuild them. The command is gmake. Includes parallel
+ builds and pattern rules.

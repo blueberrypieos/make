@@ -1,0 +1,4 @@
+debian/build/obj/src/config.h
+debian/build/obj/lib/alloca.h
+debian/build/obj/lib/fnmatch.h
+debian/build/obj/lib/glob.h
